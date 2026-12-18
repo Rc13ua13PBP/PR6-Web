@@ -11,7 +11,7 @@ describe('slugify', () => {
     expect(slugify('  --Hi!--  ')).toBe('hi');
   });
   it('повертає порожній рядок для порожнього вводу', () => {
-    expect(slugify('')).toBe('УМИСНА ПОМИЛКА');
+    expect(slugify('')).toBe('');
   });
   it('відкидає символи поза латиницею та цифрами (кирилиця, емодзі)', () => {
     expect(slugify('CI для Vite 2026 🚀')).toBe('ci-vite-2026');
