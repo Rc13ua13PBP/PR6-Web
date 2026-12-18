@@ -33,6 +33,9 @@ jobs:
       - name: Встановити залежності
         run: npm ci
 
+      - name: Перевірити залежності на вразливості
+        run: npm audit --audit-level=high
+
       - name: Перевірити стиль
         run: npm run lint
 
