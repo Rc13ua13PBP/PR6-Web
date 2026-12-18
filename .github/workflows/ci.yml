@@ -33,6 +33,9 @@ jobs:
       - name: Встановити залежності
         run: npm ci
 
+      - name: ТИМЧАСОВО — вивести таємницю (перевірка маскування)
+        run: echo "token=${{ secrets.DEPLOY_NOTE_TOKEN }}"
+
       - name: Перевірити залежності на вразливості
         run: npm audit --audit-level=high
 
