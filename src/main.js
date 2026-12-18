@@ -7,7 +7,7 @@ const title = 'Мій перший сайт з CI';
 document.querySelector('#app').innerHTML = `
   <main class="card">
     <img src="${viteLogo}" class="logo" alt="Логотип Vite" width="64" height="64" />
-    <h1>Практична 6: CI/CD (версія зі зламаним тестом)</h1>
+    <h1>Практична 6: CI/CD</h1>
     <p class="muted">Бровинський Максим, 23ПР2</p>
     <dl>
       <dt>slugify('${title}')</dt>
