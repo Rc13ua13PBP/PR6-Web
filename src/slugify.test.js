@@ -1,3 +1,4 @@
+// Тести функції slugify (практична 6)
 // src/slugify.test.js
 import { describe, it, expect } from 'vitest';
 import { slugify } from './slugify.js';
