@@ -6,3 +6,8 @@ export function slugify(text) {
     .replace(/[^a-z0-9]+/g, '-')
     .replace(/^-+|-+$/g, '');
 }
+
+export function isSlug(text) {
+  const unused = 42;
+  return slugify(text) == text;
+}
