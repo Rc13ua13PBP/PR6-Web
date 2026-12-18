@@ -1,0 +1,8 @@
+# Налаштування збірки Netlify (варіант Б).
+# Тести входять до команди збірки: якщо вони червоні, Netlify не опублікує версію.
+[build]
+  command = "npm test && npm run build"
+  publish = "dist"
+
+[build.environment]
+  NODE_VERSION = "22"
