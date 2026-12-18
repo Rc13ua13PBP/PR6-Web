@@ -3,6 +3,7 @@ import viteLogo from './assets/vite.svg';
 import { slugify } from './slugify.js';
 
 const title = 'Мій перший сайт з CI';
+const apiUrl = import.meta.env.VITE_API_URL ?? 'http://localhost:3000';
 
 document.querySelector('#app').innerHTML = `
   <main class="card">
@@ -18,6 +19,7 @@ document.querySelector('#app').innerHTML = `
     <label for="input">Спробуйте самі:</label>
     <input id="input" value="GitHub Actions + Pages" autocomplete="off" />
     <p><code id="out"></code></p>
+    <p class="api" id="api"></p>
   </main>
 `;
 
@@ -28,3 +30,5 @@ const update = () => {
 };
 input.addEventListener('input', update);
 update();
+
+document.querySelector('#api').insertAdjacentText('beforeend', ` API: ${apiUrl}`);
